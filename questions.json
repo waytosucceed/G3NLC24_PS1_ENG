@@ -1,0 +1,162 @@
+{
+  "heading": "Noun (Collective, Countable and Uncountable)",
+  "topics": [
+    {
+      "heading": "Noun (Collective, Countable and Uncountable)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which word is a collective noun for soldiers?",
+    "options": [{ "text": "Flock" }, { "text": "Army" }, { "text": "School" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word is a collective noun for musicians?",
+    "options": [{ "text": "Band" }, { "text": "Pack" }, { "text": "Cluster" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which word is a collective noun for warriors?",
+    "options": [{ "text": "Troop" }, { "text": "Class" }, { "text": "Fleet" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which word is a collective noun for directors?",
+    "options": [{ "text": "Board" }, { "text": "Herd" }, { "text": "Bunch" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which word is a collective noun for sailors?",
+    "options": [{ "text": "Swarm" }, { "text": "Pack" }, { "text": "Crew" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Which noun is countable?",
+    "options": [{ "text": "Chair" }, { "text": "Water" }, { "text": "Sand" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which noun is uncountable?",
+    "options": [{ "text": "Pencil" }, { "text": "Milk" }, { "text": "Man" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which is an uncountable noun?",
+    "options": [{ "text": "Music" }, { "text": "Ball" }, { "text": "Dog" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Choose the uncountable noun.",
+    "options": [{ "text": "Rain" }, { "text": "Book" }, { "text": "Car" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which word is a countable noun?",
+    "options": [{ "text": "Fear" }, { "text": "Spoon" }, { "text": "Rice" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Which of these is a collective noun?",
+    "options": [{ "text": "Group" }, { "text": "Chair" }, { "text": "Bottle" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which of the following is an uncountable noun?",
+    "options": [{ "text": "Egg" }, { "text": "Cat" }, { "text": "Juice" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Which is a countable noun?",
+    "options": [{ "text": "Cup" }, { "text": "Salt" }, { "text": "Butter" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Which of the following is an uncountable noun?",
+    "options": [{ "text": "Happiness" }, { "text": "Apple" }, { "text": "Table" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Which word is a collective noun for birds?",
+    "options": [{ "text": "Herd" }, { "text": "Flock" }, { "text": "Swarm" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Which is an uncountable noun?",
+    "options": [{ "text": "Laughter" }, { "text": "Pen" }, { "text": "Chair" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Which word is a countable noun?",
+    "options": [{ "text": "Bottle" }, { "text": "Smoke" }, { "text": "Flour" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Which is a collective noun for cattle?",
+    "options": [{ "text": "Herd" }, { "text": "Crowd" }, { "text": "Fleet" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Which is an uncountable noun?",
+    "options": [{ "text": "Pencil" }, { "text": "Chair" }, { "text": "Knowledge" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which noun is uncountable?",
+    "options": [{ "text": "Advice" }, { "text": "Table" }, { "text": "Bag" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word \"prattled\" mean?",
+    "options": [
+      { "text": "Spoke in a loud and angry voice" },
+      { "text": "Talked in a childish or silly way about unimportant things" },
+      { "text": "Whispered a secret to a friend" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word \"loaves\" mean?",
+    "options": [
+      { "text": "Pieces of fruit" },
+      { "text": "The plural form of loaf, meaning shaped masses of bread" },
+      { "text": "A type of cooking pan" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word \"nobility\" mean?",
+    "options": [
+      { "text": "A group of animals" },
+      { "text": "A type of building" },
+      { "text": "The quality of being noble or a person of high social rank" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
